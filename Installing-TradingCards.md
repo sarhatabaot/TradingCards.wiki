@@ -10,3 +10,10 @@ It's recommended to install Vault & an economy plugin to take advantage of econo
 Installing Addons:
 Addons are normal plugins. To install them just place them in your /plugins folder.
 Current addons are available here: [[Addons|tradingcards-addons]]
+
+
+# Migrating from 5.0 to 5.4+
+Version 5.4 brought many config changes to the plugin. 
+**It is recommended to backup all your files before moving to this version.**
+
+Once you have installed version 5.4+ you will that config.yml has been split into 3 different files with 2 new files: `general.yml`, `chances.yml`, `packs.yml` & `rarities.yml`, `series.yml`
