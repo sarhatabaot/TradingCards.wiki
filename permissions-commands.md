@@ -31,4 +31,4 @@
 | Permissions | Description |
 | ----------- | ----------- |
 | `cards.use.deck` | Allows you to use the /deck command | 
-| `cards.decks.number | Allows you to use deck number |
+| `cards.decks.number` | Allows you to use deck number |
