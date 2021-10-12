@@ -1,7 +1,8 @@
 # Official Addons:
 
-| Addon | Link |
-| ----- | ----- |
-| MythicMobs | https://github.com/TreasureIslandMC/TCMythicMobs |
-| MobArena | https://github.com/TreasureIslandMC/TCMobArena |
-| Towny | https://github.com/TreasureIslandMC/TCTowny |
+| Addon | Description | Link |
+| ----- | ----- | ----- |
+| MythicMobs | Adds support for drops from MythicMobs. | https://github.com/TreasureIslandMC/TCMythicMobs |
+| MobArena | Adds mob arena support. | https://github.com/TreasureIslandMC/TCMobArena |
+| Towny | Adds towny support. | https://github.com/TreasureIslandMC/TCTowny |
+| Recipes | Allows you to create custom recipes from cards. | https://github.com/sarhatabaot/TCRecipes |
