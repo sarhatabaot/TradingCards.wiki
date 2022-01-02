@@ -6,3 +6,10 @@
 | MobArena | Adds mob arena support. | https://github.com/TreasureIslandMC/TCMobArena |
 | Towny | Adds towny support. | https://github.com/TreasureIslandMC/TCTowny |
 | Recipes | Allows you to create custom recipes from cards. | https://github.com/sarhatabaot/TCRecipes |
+
+# Community Addons:
+
+| Addon | Description | Link |
+| ----- | ----- | ----- |
+| ResourcePack | Resource Pack for Trading Cards Plugin | https://github.com/isaaclepes/TradingCardsResource |
+
