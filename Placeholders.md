@@ -1,3 +1,21 @@
+# Internal Placeholders
+- `%player%` - Player Name
+- `%pack%` - Pack Id
+- `%card%` - Card Id
+- `%name%` - Display Name
+- `%uuid%` - Player UUID
+- `%rarity%` - Rarity Id
+- `%buyamount%` 
+- `%sellamount%`
+- `%prefix%`
+- `%color%`
+- `%buy_price%`
+- `%sell_price%`
+- `%shinyprefix%` or `%shiny_prefix%`
+- `%amount%`
+
+
+# PlaceholderAPI
 All `{id}` are written as is. Without the brackets. For example: 
 if our type id is "ranks" we would use: `%tc_type_ranks_display-name%`.
 - `%tc_version%`
