@@ -8,7 +8,7 @@
 | `/cards toggle` | Toggles card drops. |
 | `/cards give card` | Gives a card. |
 | `/cards give card shiny` | Gives a shiny card. |
-| `/cards give pack` | Allows you to use /cards give pack |
+| `/cards give pack` | Gives a pack. |
 | `/cards give random entity` | Allows you to use /cards give random entity |
 | `/cards give random rarity` | Allows you to use /cards give random rarity |
 | `/cards list` | Allows you to use /cards list |
