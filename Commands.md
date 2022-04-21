@@ -30,6 +30,7 @@
 | `/cards debug packs` | Allows you to use /cards debug packs | 
 | `/cards debug rarities` | Allows you to use /cards debug rarities |
 | `/cards debug exists` | Allows you to use /cards debug exists |
+| `/cards debug zip` | Zips all settings files into a file |
 
 # Deck Commands:
 | Commands | Description |
