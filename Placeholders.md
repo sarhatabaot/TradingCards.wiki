@@ -13,6 +13,9 @@
 - `%sell_price%`
 - `%shinyprefix%` or `%shiny_prefix%`
 - `%amount%`
+- `%cards_owned%`
+- `%shiny_cards_owned%`
+- `%cards_total%`
 
 
 # PlaceholderAPI
