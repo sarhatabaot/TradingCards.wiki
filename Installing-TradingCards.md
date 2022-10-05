@@ -4,6 +4,8 @@ Installing TradingCards is very easy!
 2. Place the jar in your `/plugins` folder
 3. Run your server!
 
+**Before starting migration you should backup all of your old files!**
+
 Dependencies:
 It's recommended to install Vault & an economy plugin to take advantage of economy features.
 
