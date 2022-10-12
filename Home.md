@@ -1,4 +1,4 @@
-# THIS WIKI IS OUTDATED, PLEASE USE https://tradingcards.sarahatabaot.net/
+# THIS WIKI IS OUTDATED, PLEASE USE https://tradingcards.sarhatabaot.net/
 Overview:
 
 * [[Installing TradingCards|installing-tradingcards]]:
